@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "author_name": "Alice Johnson",
+    "author_image": "https://i.ibb.co.com/RTKgD1HY/man-5415572-1920.jpg",
+    "cover_image": "https://i.ibb.co.com/sv6bjdPf/watch-4638673-1920.jpg",
+    "title": "The Future of Artificial Intelligence",
+    "reading_time": 8,
+    "has_tag": ["AI", "Technology", "Innovation"],
+    "description": "An exploration of how AI is transforming industries, shaping the future of work, and raising important ethical questions."
+  },
+  {
+    "id": 2,
+    "author_name": "David Kim",
+    "author_image": "https://i.ibb.co.com/RTKgD1HY/man-5415572-1920.jpg",
+    "cover_image": "https://i.ibb.co.com/S79BnmKk/workspace-2985783-1920.jpg",
+    "title": "Mastering Remote Work",
+    "reading_time": 6,
+    "has_tag": ["Remote Work", "Productivity", "Lifestyle"],
+    "description": "Practical tips and strategies to stay productive, motivated, and connected while working from home."
+  },
+  {
+    "id": 3,
+    "author_name": "Sophia Martinez",
+    "author_image": "https://i.ibb.co.com/RTKgD1HY/man-5415572-1920.jpg",
+    "cover_image": "https://i.ibb.co.com/dsQCdgqN/coffee-2425303-1920.jpg",
+    "title": "Sustainable Living: A Beginner’s Guide",
+    "reading_time": 10,
+    "has_tag": ["Sustainability", "Environment", "Lifestyle"],
+    "description": "Learn how to reduce your carbon footprint and adopt eco-friendly habits in your everyday life."
+  },
+  {
+    "id": 4,
+    "author_name": "James Carter",
+    "author_image": "https://i.ibb.co.com/RTKgD1HY/man-5415572-1920.jpg",
+    "cover_image": "https://i.ibb.co.com/mr6wdPtb/silhouette-1632912-1920.jpg",
+    "title": "The Art of Minimalism",
+    "reading_time": 7,
+    "has_tag": ["Minimalism", "Design", "Mindset"],
+    "description": "Discover the principles of minimalism and how simplifying your life can bring clarity and peace of mind."
+  },
+  {
+    "id": 5,
+    "author_name": "Emma Wilson",
+    "author_image": "https://i.ibb.co.com/RTKgD1HY/man-5415572-1920.jpg",
+    "cover_image": "https://i.ibb.co.com/Qjp0BLW8/imac-1999636-1920.png",
+    "title": "A Journey Through Space Exploration",
+    "reading_time": 12,
+    "has_tag": ["Space", "Science", "Exploration"],
+    "description": "From the moon landing to Mars missions, explore humanity’s greatest achievements in space travel and what lies ahead."
+  }
+]
